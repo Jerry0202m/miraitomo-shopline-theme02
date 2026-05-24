@@ -1,0 +1,9 @@
+{
+  "layout": "theme",
+  "sections": {
+    "main001": {
+      "type": "main-collection"
+    }
+  },
+  "order": ["main001"]
+}

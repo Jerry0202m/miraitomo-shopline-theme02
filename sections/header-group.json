@@ -1,0 +1,13 @@
+{
+  "name": "Header Group",
+  "type": "header",
+  "sections": {
+    "announcementbar": {
+      "type": "announcement-bar"
+    },
+    "siteheader": {
+      "type": "site-header"
+    }
+  },
+  "order": ["announcementbar", "siteheader"]
+}

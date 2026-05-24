@@ -1,0 +1,101 @@
+<section class="section-stack">
+  <div class="section-shell surface rounded-lg collection-main">
+    <div class="collection-main__hero">
+      <div class="collection-hero__copy">
+        <div class="eyebrow">{{ section.settings.eyebrow }}</div>
+        <h1 class="section-title">{{ collection.title }}</h1>
+        <div class="section-copy">
+          {{#if collection.description}}
+            {{{ collection.description }}}
+          {{#else/}}
+            {{{ section.settings.fallback_description }}}
+          {{/if}}
+        </div>
+        <div class="collection-hero__chips">
+          <span class="pill">{{ collection.products_count }} products</span>
+          <span class="pill">{{ section.settings.chip_1 }}</span>
+          <span class="pill">{{ section.settings.chip_2 }}</span>
+          <span class="pill">{{ section.settings.chip_3 }}</span>
+        </div>
+      </div>
+
+      <div class="collection-hero__media">
+        {{#if section.settings.image}}
+          <img src="{{ section.settings.image.url }}" alt="{{ collection.title }}" />
+        {{/if}}
+      </div>
+    </div>
+
+    <div class="product-grid">
+      {{#for collection.products limit=8 as |product|}}
+        <article class="product-card">
+          <a href="{{ product.url }}">
+            <div class="product-grid__image">
+              {{#if section.settings.placeholder_image}}
+                <img src="{{ section.settings.placeholder_image.url }}" alt="{{ product.title }}" />
+              {{/if}}
+            </div>
+            <div class="product-grid__body">
+              <p class="product-grid__eyebrow">{{ product.vendor }}</p>
+              <h3 class="product-grid__title">{{ product.title }}</h3>
+              <p class="product-grid__price">
+                <span>{{ product.price }}</span>
+              </p>
+            </div>
+          </a>
+        </article>
+      {{else}}
+        <div class="empty-state">Add products to this collection in SHOPLINE to populate the collection page.</div>
+      {{/for}}
+    </div>
+  </div>
+</section>
+
+{{#schema}}
+{
+  "name": "Main collection",
+  "class": "main-collection",
+  "settings": [
+    {
+      "type": "text",
+      "id": "eyebrow",
+      "label": "Eyebrow",
+      "default": "Collection"
+    },
+    {
+      "type": "image",
+      "id": "image",
+      "label": "Hero image"
+    },
+    {
+      "type": "image",
+      "id": "placeholder_image",
+      "label": "Fallback product image"
+    },
+    {
+      "type": "richtext",
+      "id": "fallback_description",
+      "label": "Fallback description",
+      "default": "<p>Use the collection description in SHOPLINE, or keep this as a fallback when the collection body is empty.</p>"
+    },
+    {
+      "type": "text",
+      "id": "chip_1",
+      "label": "Chip 1",
+      "default": "Indoor style"
+    },
+    {
+      "type": "text",
+      "id": "chip_2",
+      "label": "Chip 2",
+      "default": "Gift ready"
+    },
+    {
+      "type": "text",
+      "id": "chip_3",
+      "label": "Chip 3",
+      "default": "Easy care"
+    }
+  ]
+}
+{{/schema}}

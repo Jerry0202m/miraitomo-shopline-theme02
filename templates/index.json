@@ -1,0 +1,21 @@
+{
+  "layout": "theme",
+  "sections": {
+    "hero001": {
+      "type": "home-hero"
+    },
+    "products001": {
+      "type": "home-product-grid"
+    },
+    "story001": {
+      "type": "home-story"
+    },
+    "services001": {
+      "type": "home-services"
+    },
+    "faq001": {
+      "type": "home-faq"
+    }
+  },
+  "order": ["hero001", "products001", "story001", "services001", "faq001"]
+}

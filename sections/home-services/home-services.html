@@ -1,0 +1,99 @@
+<section class="section-stack">
+  <div class="section-shell surface rounded-lg services-grid">
+    <div class="eyebrow">{{ section.settings.eyebrow }}</div>
+    <h2 class="section-title">{{ section.settings.title }}</h2>
+    <div class="services-grid__items">
+      <article class="service-card">
+        <h3>{{ section.settings.title_1 }}</h3>
+        <p>{{ section.settings.copy_1 }}</p>
+      </article>
+      <article class="service-card">
+        <h3>{{ section.settings.title_2 }}</h3>
+        <p>{{ section.settings.copy_2 }}</p>
+      </article>
+      <article class="service-card">
+        <h3>{{ section.settings.title_3 }}</h3>
+        <p>{{ section.settings.copy_3 }}</p>
+      </article>
+      <article class="service-card">
+        <h3>{{ section.settings.title_4 }}</h3>
+        <p>{{ section.settings.copy_4 }}</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+{{#schema}}
+{
+  "name": "Home services",
+  "class": "home-services",
+  "settings": [
+    {
+      "type": "text",
+      "id": "eyebrow",
+      "label": "Eyebrow",
+      "default": "Service policy"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Title",
+      "default": "The reusable support modules behind the storefront"
+    },
+    {
+      "type": "text",
+      "id": "title_1",
+      "label": "Card 1 title",
+      "default": "Curated planters"
+    },
+    {
+      "type": "textarea",
+      "id": "copy_1",
+      "label": "Card 1 copy",
+      "default": "Pair products with clean planter language and simple material notes."
+    },
+    {
+      "type": "text",
+      "id": "title_2",
+      "label": "Card 2 title",
+      "default": "Easy care guidance"
+    },
+    {
+      "type": "textarea",
+      "id": "copy_2",
+      "label": "Card 2 copy",
+      "default": "Use approachable care instructions that your team can edit later."
+    },
+    {
+      "type": "text",
+      "id": "title_3",
+      "label": "Card 3 title",
+      "default": "Delivery support"
+    },
+    {
+      "type": "textarea",
+      "id": "copy_3",
+      "label": "Card 3 copy",
+      "default": "Reserve a module for shipping expectations, replacement policy, or gift notes."
+    },
+    {
+      "type": "text",
+      "id": "title_4",
+      "label": "Card 4 title",
+      "default": "Gift-ready flow"
+    },
+    {
+      "type": "textarea",
+      "id": "copy_4",
+      "label": "Card 4 copy",
+      "default": "Keep a dedicated area for gifting, occasions, and message add-ons."
+    }
+  ],
+  "presets": [
+    {
+      "name": "Home services",
+      "category": "Storytelling"
+    }
+  ]
+}
+{{/schema}}

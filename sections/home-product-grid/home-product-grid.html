@@ -1,0 +1,81 @@
+<section class="section-stack">
+  <div class="section-shell surface rounded-lg product-showcase">
+    <div class="product-showcase__head">
+      <div>
+        <div class="eyebrow">{{ section.settings.eyebrow }}</div>
+        <h2 class="section-title">{{ section.settings.title }}</h2>
+      </div>
+      {{#if section.settings.button_label}}
+        <a class="button-secondary" href="{{ section.settings.button_url }}">{{ section.settings.button_label }}</a>
+      {{/if}}
+    </div>
+
+    <div class="product-grid">
+      {{#for section.settings.products limit=8 as |product|}}
+        <article class="product-card">
+          <a href="{{ product.url }}">
+            <div class="product-grid__image">
+              <img src="{{ product | image_url(width=900) }}" alt="{{ product.title }}" />
+            </div>
+            <div class="product-grid__body">
+              <p class="product-grid__eyebrow">{{ product.vendor }}</p>
+              <h3 class="product-grid__title">{{ product.title }}</h3>
+              <p class="product-grid__price">
+                <span>{{ money product.price }}</span>
+                {{#if product.compare_at_price '>' product.price}}
+                  <s>{{ money product.compare_at_price }}</s>
+                {{/if}}
+              </p>
+              <span class="button-secondary product-grid__cta">View product</span>
+            </div>
+          </a>
+        </article>
+      {{else}}
+        <div class="empty-state">Choose products in the theme editor to populate this section.</div>
+      {{/for}}
+    </div>
+  </div>
+</section>
+
+{{#schema}}
+{
+  "name": "Home product grid",
+  "class": "home-product-grid",
+  "settings": [
+    {
+      "type": "text",
+      "id": "eyebrow",
+      "label": "Eyebrow",
+      "default": "Featured products"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Title",
+      "default": "Curated products you can swap for your own catalog"
+    },
+    {
+      "type": "product_list",
+      "id": "products",
+      "label": "Products"
+    },
+    {
+      "type": "text",
+      "id": "button_label",
+      "label": "Button label",
+      "default": "Browse collection"
+    },
+    {
+      "type": "url",
+      "id": "button_url",
+      "label": "Button URL"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Home product grid",
+      "category": "Products"
+    }
+  ]
+}
+{{/schema}}

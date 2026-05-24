@@ -1,0 +1,21 @@
+{
+  "theme_name": "miraitomo.shopline-theme02",
+  "theme_version": "0.1.0",
+  "theme_author": "OpenAI Codex",
+  "theme_documentation_url": "https://help.shopline.com/",
+  "theme_support_url": "https://help.shopline.com/",
+  "theme_type_version": "OS_3.0",
+  "schemas": [
+    {
+      "name": "Theme settings",
+      "settings": [
+        {
+          "type": "text",
+          "id": "brand_name",
+          "label": "Brand name",
+          "default": "MIRAITOMO"
+        }
+      ]
+    }
+  ]
+}

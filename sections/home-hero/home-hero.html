@@ -1,0 +1,241 @@
+<section class="hero">
+  <div class="section-shell surface rounded-xl hero__card">
+    <div class="hero__copy">
+      <div class="eyebrow">{{ section.settings.eyebrow }}</div>
+      <h1 class="section-title">{{ section.settings.title }}</h1>
+      <div class="section-copy">{{{ section.settings.copy }}}</div>
+
+      <div class="hero__links">
+        {{#if section.settings.link_label_1}}
+          <a href="{{ section.settings.link_url_1 }}">{{ section.settings.link_label_1 }}</a>
+        {{/if}}
+        {{#if section.settings.link_label_2}}
+          <a href="{{ section.settings.link_url_2 }}">{{ section.settings.link_label_2 }}</a>
+        {{/if}}
+        {{#if section.settings.link_label_3}}
+          <a href="{{ section.settings.link_url_3 }}">{{ section.settings.link_label_3 }}</a>
+        {{/if}}
+      </div>
+
+      <div class="hero__cta">
+        {{#if section.settings.button_label_primary}}
+          <a class="button-primary" href="{{ section.settings.button_url_primary }}">{{ section.settings.button_label_primary }}</a>
+        {{/if}}
+        {{#if section.settings.button_label_secondary}}
+          <a class="button-secondary" href="{{ section.settings.button_url_secondary }}">{{ section.settings.button_label_secondary }}</a>
+        {{/if}}
+      </div>
+
+      <div class="hero__stats">
+        <article class="hero__stat">
+          <strong>{{ section.settings.metric_value_1 }}</strong>
+          <span>{{ section.settings.metric_label_1 }}</span>
+        </article>
+        <article class="hero__stat">
+          <strong>{{ section.settings.metric_value_2 }}</strong>
+          <span>{{ section.settings.metric_label_2 }}</span>
+        </article>
+        <article class="hero__stat">
+          <strong>{{ section.settings.metric_value_3 }}</strong>
+          <span>{{ section.settings.metric_label_3 }}</span>
+        </article>
+      </div>
+    </div>
+
+    <div class="hero__media">
+      <div class="hero__frame">
+        {{#if section.settings.main_image}}
+          <img
+            src="{{ section.settings.main_image.url }}"
+            alt="{{ section.settings.main_image.alt }}"
+            data-hero-frame
+          />
+        {{/if}}
+      </div>
+
+      <div class="hero__thumbs">
+        {{#if section.settings.thumb_image_1}}
+          <img
+            src="{{ section.settings.thumb_image_1.url }}"
+            alt="{{ section.settings.thumb_image_1.alt }}"
+            data-hero-thumb="{{ section.settings.thumb_image_1.url }}"
+            data-hero-alt="{{ section.settings.thumb_image_1.alt }}"
+          />
+        {{/if}}
+        {{#if section.settings.thumb_image_2}}
+          <img
+            src="{{ section.settings.thumb_image_2.url }}"
+            alt="{{ section.settings.thumb_image_2.alt }}"
+            data-hero-thumb="{{ section.settings.thumb_image_2.url }}"
+            data-hero-alt="{{ section.settings.thumb_image_2.alt }}"
+          />
+        {{/if}}
+        {{#if section.settings.thumb_image_3}}
+          <img
+            src="{{ section.settings.thumb_image_3.url }}"
+            alt="{{ section.settings.thumb_image_3.alt }}"
+            data-hero-thumb="{{ section.settings.thumb_image_3.url }}"
+            data-hero-alt="{{ section.settings.thumb_image_3.alt }}"
+          />
+        {{/if}}
+        {{#if section.settings.thumb_image_4}}
+          <img
+            src="{{ section.settings.thumb_image_4.url }}"
+            alt="{{ section.settings.thumb_image_4.alt }}"
+            data-hero-thumb="{{ section.settings.thumb_image_4.url }}"
+            data-hero-alt="{{ section.settings.thumb_image_4.alt }}"
+          />
+        {{/if}}
+      </div>
+    </div>
+  </div>
+</section>
+
+{{#schema}}
+{
+  "name": "Home hero",
+  "class": "home-hero",
+  "settings": [
+    {
+      "type": "text",
+      "id": "eyebrow",
+      "label": "Eyebrow",
+      "default": "Collection"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Title",
+      "default": "Let plants settle naturally into everyday spaces"
+    },
+    {
+      "type": "richtext",
+      "id": "copy",
+      "label": "Copy",
+      "default": "<p>Create a storefront landing experience inspired by premium plant brands while keeping every product card editable inside SHOPLINE.</p>"
+    },
+    {
+      "type": "text",
+      "id": "link_label_1",
+      "label": "Inline link 1 label",
+      "default": "Plant care"
+    },
+    {
+      "type": "url",
+      "id": "link_url_1",
+      "label": "Inline link 1 URL"
+    },
+    {
+      "type": "text",
+      "id": "link_label_2",
+      "label": "Inline link 2 label",
+      "default": "Gift ideas"
+    },
+    {
+      "type": "url",
+      "id": "link_url_2",
+      "label": "Inline link 2 URL"
+    },
+    {
+      "type": "text",
+      "id": "link_label_3",
+      "label": "Inline link 3 label",
+      "default": "Reviews"
+    },
+    {
+      "type": "url",
+      "id": "link_url_3",
+      "label": "Inline link 3 URL"
+    },
+    {
+      "type": "text",
+      "id": "button_label_primary",
+      "label": "Primary button label",
+      "default": "Shop now"
+    },
+    {
+      "type": "url",
+      "id": "button_url_primary",
+      "label": "Primary button URL"
+    },
+    {
+      "type": "text",
+      "id": "button_label_secondary",
+      "label": "Secondary button label",
+      "default": "View best sellers"
+    },
+    {
+      "type": "url",
+      "id": "button_url_secondary",
+      "label": "Secondary button URL"
+    },
+    {
+      "type": "text",
+      "id": "metric_value_1",
+      "label": "Metric 1 value",
+      "default": "42"
+    },
+    {
+      "type": "text",
+      "id": "metric_label_1",
+      "label": "Metric 1 label",
+      "default": "collection ideas"
+    },
+    {
+      "type": "text",
+      "id": "metric_value_2",
+      "label": "Metric 2 value",
+      "default": "4.9"
+    },
+    {
+      "type": "text",
+      "id": "metric_label_2",
+      "label": "Metric 2 label",
+      "default": "average rating"
+    },
+    {
+      "type": "text",
+      "id": "metric_value_3",
+      "label": "Metric 3 value",
+      "default": "14 days"
+    },
+    {
+      "type": "text",
+      "id": "metric_label_3",
+      "label": "Metric 3 label",
+      "default": "exchange support"
+    },
+    {
+      "type": "image",
+      "id": "main_image",
+      "label": "Main image"
+    },
+    {
+      "type": "image",
+      "id": "thumb_image_1",
+      "label": "Thumb image 1"
+    },
+    {
+      "type": "image",
+      "id": "thumb_image_2",
+      "label": "Thumb image 2"
+    },
+    {
+      "type": "image",
+      "id": "thumb_image_3",
+      "label": "Thumb image 3"
+    },
+    {
+      "type": "image",
+      "id": "thumb_image_4",
+      "label": "Thumb image 4"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Home hero",
+      "category": "Hero"
+    }
+  ]
+}
+{{/schema}}

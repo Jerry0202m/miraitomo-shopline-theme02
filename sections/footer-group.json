@@ -1,0 +1,10 @@
+{
+  "name": "Footer Group",
+  "type": "footer",
+  "sections": {
+    "sitefooter": {
+      "type": "site-footer"
+    }
+  },
+  "order": ["sitefooter"]
+}

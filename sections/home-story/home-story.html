@@ -1,0 +1,120 @@
+<section class="section-stack">
+  <div class="section-shell surface rounded-lg story-split">
+    <div class="story-copy">
+      <div class="eyebrow">{{ section.settings.eyebrow }}</div>
+      <h2 class="section-title">{{ section.settings.title }}</h2>
+      <div class="section-copy">{{{ section.settings.copy }}}</div>
+
+      <div class="story-list">
+        <article>
+          <h3>{{ section.settings.card_title_1 }}</h3>
+          <p>{{ section.settings.card_copy_1 }}</p>
+        </article>
+        <article>
+          <h3>{{ section.settings.card_title_2 }}</h3>
+          <p>{{ section.settings.card_copy_2 }}</p>
+        </article>
+        <article>
+          <h3>{{ section.settings.card_title_3 }}</h3>
+          <p>{{ section.settings.card_copy_3 }}</p>
+        </article>
+        <article>
+          <h3>{{ section.settings.card_title_4 }}</h3>
+          <p>{{ section.settings.card_copy_4 }}</p>
+        </article>
+      </div>
+    </div>
+
+    <div class="story-media">
+      {{#if section.settings.image}}
+        <img src="{{ section.settings.image.url }}" alt="{{ section.settings.image.alt }}" />
+      {{/if}}
+    </div>
+  </div>
+</section>
+
+{{#schema}}
+{
+  "name": "Home story split",
+  "class": "home-story",
+  "settings": [
+    {
+      "type": "text",
+      "id": "eyebrow",
+      "label": "Eyebrow",
+      "default": "Why this layout works"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Title",
+      "default": "A premium editorial rhythm without locking content in code"
+    },
+    {
+      "type": "richtext",
+      "id": "copy",
+      "label": "Copy",
+      "default": "<p>Use this section to explain your brand, plant styling approach, or seasonal campaign while keeping the homepage modular inside the visual editor.</p>"
+    },
+    {
+      "type": "image",
+      "id": "image",
+      "label": "Image"
+    },
+    {
+      "type": "text",
+      "id": "card_title_1",
+      "label": "Card 1 title",
+      "default": "By size"
+    },
+    {
+      "type": "textarea",
+      "id": "card_copy_1",
+      "label": "Card 1 copy",
+      "default": "Guide shoppers from desktop plants to statement floor plants."
+    },
+    {
+      "type": "text",
+      "id": "card_title_2",
+      "label": "Card 2 title",
+      "default": "By room"
+    },
+    {
+      "type": "textarea",
+      "id": "card_copy_2",
+      "label": "Card 2 copy",
+      "default": "Create landing paths for living room, bedroom, entryway, and desk setups."
+    },
+    {
+      "type": "text",
+      "id": "card_title_3",
+      "label": "Card 3 title",
+      "default": "By style"
+    },
+    {
+      "type": "textarea",
+      "id": "card_copy_3",
+      "label": "Card 3 copy",
+      "default": "Support minimal, warm, or gift-focused storytelling with dedicated modules."
+    },
+    {
+      "type": "text",
+      "id": "card_title_4",
+      "label": "Card 4 title",
+      "default": "By ease of care"
+    },
+    {
+      "type": "textarea",
+      "id": "card_copy_4",
+      "label": "Card 4 copy",
+      "default": "Help first-time buyers start confidently with light care education."
+    }
+  ],
+  "presets": [
+    {
+      "name": "Home story split",
+      "category": "Storytelling"
+    }
+  ]
+}
+{{/schema}}

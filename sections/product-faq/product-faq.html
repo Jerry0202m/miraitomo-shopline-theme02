@@ -1,0 +1,104 @@
+<section class="section-stack">
+  <div class="section-shell surface rounded-lg faq-grid">
+    <div class="faq-grid__head">
+      <div>
+        <div class="eyebrow">{{ section.settings.eyebrow }}</div>
+        <h2 class="section-title">{{ section.settings.title }}</h2>
+      </div>
+    </div>
+
+    <div class="faq-grid__items">
+      <details open>
+        <summary>{{ section.settings.q1 }}</summary>
+        <p>{{ section.settings.a1 }}</p>
+      </details>
+      <details>
+        <summary>{{ section.settings.q2 }}</summary>
+        <p>{{ section.settings.a2 }}</p>
+      </details>
+      <details>
+        <summary>{{ section.settings.q3 }}</summary>
+        <p>{{ section.settings.a3 }}</p>
+      </details>
+      <details>
+        <summary>{{ section.settings.q4 }}</summary>
+        <p>{{ section.settings.a4 }}</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+{{#schema}}
+{
+  "name": "Product FAQ",
+  "class": "product-faq",
+  "settings": [
+    {
+      "type": "text",
+      "id": "eyebrow",
+      "label": "Eyebrow",
+      "default": "FAQ"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Title",
+      "default": "Questions for this product type"
+    },
+    {
+      "type": "text",
+      "id": "q1",
+      "label": "Question 1",
+      "default": "Is this suitable for first-time buyers?"
+    },
+    {
+      "type": "textarea",
+      "id": "a1",
+      "label": "Answer 1",
+      "default": "Use this space for a short confidence-building answer."
+    },
+    {
+      "type": "text",
+      "id": "q2",
+      "label": "Question 2",
+      "default": "Where should I place this at home?"
+    },
+    {
+      "type": "textarea",
+      "id": "a2",
+      "label": "Answer 2",
+      "default": "Add your room and lighting suggestions here."
+    },
+    {
+      "type": "text",
+      "id": "q3",
+      "label": "Question 3",
+      "default": "Can this be sent as a gift?"
+    },
+    {
+      "type": "textarea",
+      "id": "a3",
+      "label": "Answer 3",
+      "default": "Use this answer to explain gifting suitability and handling."
+    },
+    {
+      "type": "text",
+      "id": "q4",
+      "label": "Question 4",
+      "default": "Do I need to repot it on arrival?"
+    },
+    {
+      "type": "textarea",
+      "id": "a4",
+      "label": "Answer 4",
+      "default": "Write your own arrival and acclimation guidance here."
+    }
+  ],
+  "presets": [
+    {
+      "name": "Product FAQ",
+      "category": "Product"
+    }
+  ]
+}
+{{/schema}}

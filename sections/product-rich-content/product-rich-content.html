@@ -1,0 +1,122 @@
+<section class="section-stack">
+  <div class="section-shell surface rounded-lg rich-content">
+    <div class="rich-content__head">
+      <div class="rich-content__intro">
+        <div class="eyebrow">{{ section.settings.eyebrow }}</div>
+        <h2 class="section-title">{{ section.settings.title }}</h2>
+        <div class="section-copy">{{{ section.settings.copy }}}</div>
+      </div>
+    </div>
+
+    <div class="rich-content__grid">
+      <article class="rich-card">
+        <h3>{{ section.settings.card_title_1 }}</h3>
+        <p>{{ section.settings.card_copy_1 }}</p>
+      </article>
+      <article class="rich-card">
+        <h3>{{ section.settings.card_title_2 }}</h3>
+        <p>{{ section.settings.card_copy_2 }}</p>
+      </article>
+      <article class="rich-card">
+        <h3>{{ section.settings.card_title_3 }}</h3>
+        <p>{{ section.settings.card_copy_3 }}</p>
+      </article>
+      <article class="rich-card">
+        <h3>{{ section.settings.card_title_4 }}</h3>
+        <p>{{ section.settings.card_copy_4 }}</p>
+      </article>
+    </div>
+
+    {{#if section.settings.image}}
+      <div class="rich-content__visual">
+        <img src="{{ section.settings.image.url }}" alt="{{ section.settings.image.alt }}" />
+      </div>
+    {{/if}}
+  </div>
+</section>
+
+{{#schema}}
+{
+  "name": "Product rich content",
+  "class": "product-rich-content",
+  "settings": [
+    {
+      "type": "text",
+      "id": "eyebrow",
+      "label": "Eyebrow",
+      "default": "Additional content"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Title",
+      "default": "Flexible content modules for care, placement, and gifting"
+    },
+    {
+      "type": "richtext",
+      "id": "copy",
+      "label": "Copy",
+      "default": "<p>Use this section to add the non-product-data content you want on the product page, such as care tips, room styling suggestions, delivery expectations, or service notes.</p>"
+    },
+    {
+      "type": "image",
+      "id": "image",
+      "label": "Image"
+    },
+    {
+      "type": "text",
+      "id": "card_title_1",
+      "label": "Card 1 title",
+      "default": "Care guidance"
+    },
+    {
+      "type": "textarea",
+      "id": "card_copy_1",
+      "label": "Card 1 copy",
+      "default": "Write a short care note here."
+    },
+    {
+      "type": "text",
+      "id": "card_title_2",
+      "label": "Card 2 title",
+      "default": "Placement ideas"
+    },
+    {
+      "type": "textarea",
+      "id": "card_copy_2",
+      "label": "Card 2 copy",
+      "default": "Describe suitable rooms, light, or furniture pairings."
+    },
+    {
+      "type": "text",
+      "id": "card_title_3",
+      "label": "Card 3 title",
+      "default": "Shipping notes"
+    },
+    {
+      "type": "textarea",
+      "id": "card_copy_3",
+      "label": "Card 3 copy",
+      "default": "Add dispatch, packing, or replacement details."
+    },
+    {
+      "type": "text",
+      "id": "card_title_4",
+      "label": "Card 4 title",
+      "default": "Gift positioning"
+    },
+    {
+      "type": "textarea",
+      "id": "card_copy_4",
+      "label": "Card 4 copy",
+      "default": "Explain why this product works as a gift."
+    }
+  ],
+  "presets": [
+    {
+      "name": "Product rich content",
+      "category": "Product"
+    }
+  ]
+}
+{{/schema}}

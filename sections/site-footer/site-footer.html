@@ -1,0 +1,87 @@
+<footer class="site-footer section-shell surface rounded-lg">
+  <div class="site-footer__shell">
+    <div class="site-footer__brand">
+      <h3>{{ section.settings.brand }}</h3>
+      <p>{{ section.settings.copy }}</p>
+    </div>
+
+    <div class="site-footer__links">
+      {{#if section.settings.link_label_1}}
+        <a href="{{ section.settings.link_url_1 }}">{{ section.settings.link_label_1 }}</a>
+      {{/if}}
+      {{#if section.settings.link_label_2}}
+        <a href="{{ section.settings.link_url_2 }}">{{ section.settings.link_label_2 }}</a>
+      {{/if}}
+      {{#if section.settings.link_label_3}}
+        <a href="{{ section.settings.link_url_3 }}">{{ section.settings.link_label_3 }}</a>
+      {{/if}}
+      {{#if section.settings.link_label_4}}
+        <a href="{{ section.settings.link_url_4 }}">{{ section.settings.link_label_4 }}</a>
+      {{/if}}
+    </div>
+  </div>
+</footer>
+
+{{#schema}}
+{
+  "name": "Site footer",
+  "settings": [
+    {
+      "type": "text",
+      "id": "brand",
+      "label": "Brand name",
+      "default": "MIRAITOMO"
+    },
+    {
+      "type": "textarea",
+      "id": "copy",
+      "label": "Footer copy",
+      "default": "Plants curated for modern living. Replace this text with your own shipping, support, or brand message."
+    },
+    {
+      "type": "text",
+      "id": "link_label_1",
+      "label": "Link 1 label",
+      "default": "Home"
+    },
+    {
+      "type": "url",
+      "id": "link_url_1",
+      "label": "Link 1 URL"
+    },
+    {
+      "type": "text",
+      "id": "link_label_2",
+      "label": "Link 2 label",
+      "default": "Plants"
+    },
+    {
+      "type": "url",
+      "id": "link_url_2",
+      "label": "Link 2 URL"
+    },
+    {
+      "type": "text",
+      "id": "link_label_3",
+      "label": "Link 3 label",
+      "default": "Care Guide"
+    },
+    {
+      "type": "url",
+      "id": "link_url_3",
+      "label": "Link 3 URL"
+    },
+    {
+      "type": "text",
+      "id": "link_label_4",
+      "label": "Link 4 label",
+      "default": "Contact"
+    },
+    {
+      "type": "url",
+      "id": "link_url_4",
+      "label": "Link 4 URL"
+    }
+  ]
+}
+{{/schema}}

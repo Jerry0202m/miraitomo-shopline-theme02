@@ -1,0 +1,86 @@
+<header class="site-header">
+  <div class="site-header__bar">
+    <a class="site-header__brand" href="/">
+      {{ section.settings.brand }}
+    </a>
+
+    <nav class="site-header__nav" aria-label="Primary navigation">
+      {{#if section.settings.link_label_1}}
+        <a href="{{ section.settings.link_url_1 }}">{{ section.settings.link_label_1 }}</a>
+      {{/if}}
+      {{#if section.settings.link_label_2}}
+        <a href="{{ section.settings.link_url_2 }}">{{ section.settings.link_label_2 }}</a>
+      {{/if}}
+      {{#if section.settings.link_label_3}}
+        <a href="{{ section.settings.link_url_3 }}">{{ section.settings.link_label_3 }}</a>
+      {{/if}}
+      {{#if section.settings.link_label_4}}
+        <a href="{{ section.settings.link_url_4 }}">{{ section.settings.link_label_4 }}</a>
+      {{/if}}
+    </nav>
+
+    <div class="site-header__actions">
+      <span class="icon-shell">S</span>
+      <span class="icon-shell">U</span>
+      <span class="icon-shell">C</span>
+    </div>
+  </div>
+</header>
+
+{{#schema}}
+{
+  "name": "Site header",
+  "settings": [
+    {
+      "type": "text",
+      "id": "brand",
+      "label": "Brand name",
+      "default": "MIRAITOMO"
+    },
+    {
+      "type": "text",
+      "id": "link_label_1",
+      "label": "Link 1 label",
+      "default": "All Plants"
+    },
+    {
+      "type": "url",
+      "id": "link_url_1",
+      "label": "Link 1 URL"
+    },
+    {
+      "type": "text",
+      "id": "link_label_2",
+      "label": "Link 2 label",
+      "default": "Collections"
+    },
+    {
+      "type": "url",
+      "id": "link_url_2",
+      "label": "Link 2 URL"
+    },
+    {
+      "type": "text",
+      "id": "link_label_3",
+      "label": "Link 3 label",
+      "default": "Contact"
+    },
+    {
+      "type": "url",
+      "id": "link_url_3",
+      "label": "Link 3 URL"
+    },
+    {
+      "type": "text",
+      "id": "link_label_4",
+      "label": "Link 4 label",
+      "default": "Order Tracking"
+    },
+    {
+      "type": "url",
+      "id": "link_url_4",
+      "label": "Link 4 URL"
+    }
+  ]
+}
+{{/schema}}

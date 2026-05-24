@@ -1,0 +1,15 @@
+{
+  "layout": "theme",
+  "sections": {
+    "main001": {
+      "type": "product-main"
+    },
+    "rich001": {
+      "type": "product-rich-content"
+    },
+    "faq001": {
+      "type": "product-faq"
+    }
+  },
+  "order": ["main001", "rich001", "faq001"]
+}
